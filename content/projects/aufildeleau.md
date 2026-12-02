@@ -3,6 +3,7 @@ title: "au fil de l'eau"
 date: 2024-04-26
 comment: true
 ---
+`⠀⠀3D generalist (Unreal Engine)⠀⠀`  
 
 au fil de l'eau is an immersive and interactive installation in which the audience is led through the depths of the ocean. the public is invited to contemplate and listen to the flora and fauna which inhabits these waters as well as interacting in various ways to affect this environment.
 

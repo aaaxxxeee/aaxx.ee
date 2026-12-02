@@ -1,10 +1,10 @@
 :root {
   /* Typography */
 
-  --spacing-base: 1.5em;
+  --spacing-base: 1.2rem;
   --font-family-mono: Inter,Inter-Regular,Iosevka Thin,Helvetica,Century Gothic,CenturyGothic,AppleGothic,sans-serif; 
-  --font-size-base: 1em;
-  --font-size-small: 0.9em;
+  --font-size-base: 0.8rem;
+  --font-size-small: 0.9rem;
 
 
   /* Spacing */
@@ -23,10 +23,10 @@
   --color-selection-code-bg: #ffffff;
 
   /* Layout */
-  --container-width: 70ch;
-  --border-radius: 3px;
-  --gap-base: 1em;
-  --gap-small: 0.5em;
+  --container-width: 40rem;
+  --border-radius: 0.1rem;
+  --gap-base: 1rem;
+  --gap-small: 0.5rem;
 
   /* Breakpoints */
   --breakpoint-mobile: 600px;
@@ -113,7 +113,7 @@ body {
   display: grid;
   grid-template-rows: auto 1fr auto;
   grid-template-columns: minmax(auto, var(--container-width));
-  justify-content: center;
+  justify-content:center;
   padding: var(--spacing-lg);
   gap: var(--spacing-lg);
   position: relative;
@@ -130,7 +130,7 @@ html::before {
   position:fixed;
   inset: 0;
   z-index: 0;
-  background: rgb(5, 5, 5) url('https://github.com/aaaxxxeee/aaxx.ee/blob/resources/background.gif?raw=true');
+  background: rgb(1, 1, 1) url('https://github.com/aaaxxxeee/aaxx.ee/blob/resources/background.gif?raw=true');
   background-repeat: no-repeat;
   background-blend-mode:color;
   background-position:span;
@@ -143,9 +143,9 @@ html::before {
 
 a {
   display: display-block;
-  margin-left: -0.16666em;
+  margin-left: -0.16666rem;
   text-decoration: none;
-  border-bottom: 1px dotted;
+  border-bottom: 0.0625rem dotted;
 }
 
 p,
@@ -200,7 +200,7 @@ h5::before {
 
 .highlight {
   background: var(--color-border);
-  padding: 0 3px;
+  padding: 0 3rem;
 }
 
 time {
@@ -211,13 +211,14 @@ footer {
   padding: calc(var(--spacing-base) * 0) 0;
   text-align: right;
 }
+
 footer p {
   margin-bottom: 0;
 }
 
 pre {
   background: var(--color-bg-secondary);
-  border: 1px solid var(--color-border);
+  border: 1rem solid var(--color-border);
   padding: var(--spacing-sm);
   border-radius: var(--border-radius);
   white-space: pre-wrap;
@@ -231,7 +232,7 @@ pre ::selection {
 
 p > code {
   background: var(--color-bg-secondary);
-  border: 1px solid var(--color-border);
+  border: 0.1rem solid var(--color-border);
   border-radius: var(--border-radius);
   white-space: pre-wrap;
   word-wrap: break-word;
@@ -284,7 +285,7 @@ p > code ::selection {
   align-items: center;
   color: #888;
   flex-shrink: 0;
-  max-width: 200px; /* Limit maximum width on small screens */
+  max-width: 200rem; /* Limit maximum width on small screens */
 }
 
 .path-nav li.current {
@@ -294,7 +295,7 @@ p > code ::selection {
 .path-nav li a {
   text-decoration: none;
   border-bottom: none;
-  padding: 0 0.25em;
+  padding: 0 0.25rem;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -360,7 +361,7 @@ p > code ::selection {
   padding: 0;
   margin: 0;
   display: flex;
-  gap: 1em;
+  gap: 1rem;
 }
 
 .terminal-nav nav ul li {
@@ -484,11 +485,11 @@ blockquote > :last-child {
 
 @media (max-device-width: 600px) {
   body {
-    padding-top: 2em;
+    padding-top: 2rem;
   }
 
   pre {
-    max-width: calc(100vw - 4em);
+    max-width: calc(100vw - 4rem);
   }
 }
 

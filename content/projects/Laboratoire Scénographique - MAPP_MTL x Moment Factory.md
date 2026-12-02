@@ -4,6 +4,7 @@ date: 2024-09-29
 comment: true
 #tags: ["projects"]
 ---
+`⠀⠀scenographer (Touchdesigner)⠀⠀`  
 
 In September 2024 I had the opportunity to be apart of the people who worked on the closing party of the MAPP_MTL festival which took place on September 29th 2024 at Moment Factory.
 
