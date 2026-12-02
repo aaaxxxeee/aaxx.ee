@@ -3,7 +3,7 @@ title: "szklana flora"
 date: 2024-09-26
 comment: true
 ---
-`⠀⠀3D simulation (Houdini)⠀⠀`  
+<p><code style="background: #14000f">⠀⠀3D simulation (Houdini)⠀⠀</code></p> 
 
 “szklana flora” or “La flore de verre” is a collaborative project made with polish/german producer⠀[Jakub Stefaniak](www.instagram.com/hellosheg/) . 
 

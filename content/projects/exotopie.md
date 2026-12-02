@@ -4,7 +4,7 @@ date: 2025-03-08
 comment: true
 #tags: ["projects"]
 ---
-`⠀⠀3D generalist (Houdini, Unreal Engine, Touchdesigner)⠀⠀` 
+<p><code style="background: #14000f">⠀⠀3D generalist (Houdini, Unreal Engine, Touchdesigner)⠀⠀</code></p> 
 
 <a class="no-underline-media"><img src="https://raw.githubusercontent.com/aaaxxxeee/aaxx.ee/refs/heads/resources/783A9451.jpeg" alt="a picture of my cat molly"></a>
 

@@ -3,7 +3,7 @@ title: "immaterial affect"
 date: 2025-12-02
 comment: true
 ---
-`⠀⠀artist (laser engraving, graphic design, python)⠀⠀`  
+<p><code style="background: #14000f">⠀⠀artist (laser engraving, graphic design, python)⠀⠀</code></p> 
 
 Nowadays, data is a pretty dispensable resource, but if we were to look back 2 decades from today, we’d be amazed to see how far drive density has evolved.
 
