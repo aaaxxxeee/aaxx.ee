@@ -9,5 +9,3 @@ I'm interested in everything related to media arts. I have a self-taught backgro
 I did not use AI for this website nor for the projects it showcases.
 
 Don't hesitate to reach out!
-
-<img src="https://raw.githubusercontent.com/aaaxxxeee/aaxx.ee/refs/heads/resources/AA.png" style="align-self: start; max-width: 100px; max-height: 100px;" alt="">

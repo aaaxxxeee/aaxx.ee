@@ -28,7 +28,7 @@ email = "alexandrebeuz121@gmail.com"
 
 [menu]
   [[menu.main]]
-    name = "projects"
+    name = "projects⠀⋯"
     url = "/projects/"
     weight = 1
   [[menu.main]]
